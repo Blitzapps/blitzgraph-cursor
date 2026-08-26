@@ -1,0 +1,29 @@
+.cursor-plugin/plugin.json
+  s_fc9e1642ebbb27::t_d5b4c2414003d9 1-14
+.gitignore
+  s_fc9e1642ebbb27::t_b54256c952fe87 1-2
+LICENSE
+  s_fc9e1642ebbb27::t_0a10e98c3065aa 1-21
+README.md
+  s_fc9e1642ebbb27::t_ac5b33a6a300dc 1-42
+mcp.json
+  s_fc9e1642ebbb27::t_516c682c011e20 1-7
+skills/blitzgraph/SKILL.md
+  s_fc9e1642ebbb27::t_8f48ca8f898ee3 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "aeb259590e026945fdb099ed4ea30500aa39ca27",
+  "prompts": {},
+  "sessions": {
+    "s_fc9e1642ebbb27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a03b0f-f2dd-7fc1-b7d5-580fb74369e6",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Loic Veillard <l.veillard@gmail.com>"
+    }
+  }
+}
