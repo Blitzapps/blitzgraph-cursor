@@ -1,0 +1,14 @@
+{
+  "name": "blitzgraph",
+  "displayName": "BlitzGraph",
+  "version": "1.0.0",
+  "description": "Connect Cursor to your BlitzGraph graph backend. Typed BQL query/mutate, schema, portals, and docs over MCP 2026-07-28 (CIMD OAuth, streamable HTTP).",
+  "author": {
+    "name": "BlitzGraph"
+  },
+  "homepage": "https://blitzgraph.com",
+  "repository": "https://github.com/Blitzapps/blitzgraph-cursor",
+  "license": "MIT",
+  "keywords": ["blitzgraph", "graph", "database", "mcp", "bql", "cimd"],
+  "logo": "assets/logo.png"
+}
