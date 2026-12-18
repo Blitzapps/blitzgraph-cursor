@@ -1,14 +1,22 @@
 {
   "name": "blitzgraph",
-  "displayName": "BlitzGraph",
-  "version": "1.0.0",
-  "description": "Connect Cursor to your BlitzGraph graph backend. Typed BQL query/mutate, schema, portals, and docs over MCP 2026-07-28 (CIMD OAuth, streamable HTTP).",
+  "version": "1.0.1",
+  "description": "Idea in, app out: build full apps from the AI agent you already use. One BlitzGraph subscription covers a graph database, frontend builder, authentication, workflow engine and hosting. Designed to reduce token usage when building apps and automations.",
   "author": {
-    "name": "BlitzGraph"
+    "name": "Blitz",
+    "url": "https://blitzgraph.com"
   },
   "homepage": "https://blitzgraph.com",
-  "repository": "https://github.com/Blitzapps/blitzgraph-cursor",
+  "keywords": [
+    "graph",
+    "database",
+    "backend",
+    "app builder",
+    "workflows",
+    "MCP"
+  ],
+  "displayName": "BlitzGraph",
+  "repository": "https://github.com/Blitzapps/agent-plugins",
   "license": "MIT",
-  "keywords": ["blitzgraph", "graph", "database", "mcp", "bql", "cimd"],
   "logo": "assets/logo.png"
 }

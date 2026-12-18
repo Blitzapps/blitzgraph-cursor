@@ -1,42 +1,13 @@
-# BlitzGraph Cursor plugin
+# BlitzGraph for Cursor
 
-Official Cursor / Grok Bot plugin for [BlitzGraph](https://blitzgraph.com): the AI-native graph backend.
+We now maintain the BlitzGraph plugin in [Blitzapps/agent-plugins](https://github.com/Blitzapps/agent-plugins). Use that repository for new installations, updates and issues.
 
-This package does not ship a local MCP server. It points Cursor at the hosted BlitzGraph MCP:
+[Download the latest Cursor plugin](https://github.com/Blitzapps/agent-plugins/releases/latest/download/cursor.zip) or [read the setup guide](https://github.com/Blitzapps/agent-plugins#connect).
 
-```json
-{
-  "mcpServers": {
-    "blitzgraph": {
-      "url": "https://blitzgraph.com/mcp"
-    }
-  }
-}
-```
+## Already connected?
 
-## Protocol (origin/main)
+Your existing Space connection still works at `https://blitzgraph.com/mcp`. Keep one BlitzGraph connection in Cursor. If you installed the plugin from this repository, switch to the new source for future updates.
 
-- Transport: streamable HTTP, `POST /mcp` (JSON). MCP sessions are not used.
-- Protocol: MCP `2026-07-28` via `@modelcontextprotocol/server` v2.
-- Auth: OAuth with **CIMD** (Client ID Metadata Documents). Dynamic Client Registration is disabled. The host must present a URL `client_id`.
-- Resource: `https://blitzgraph.com/mcp`
-- Required scope: `mcp`
-- Discovery: `/.well-known/oauth-protected-resource` and `/.well-known/oauth-protected-resource/mcp`
+To check the connection, ask your agent “Which BlitzGraph Space did I connect? Show my permissions without changing any data.”
 
-Sign in once in the browser. The grant is bound to one database and namespace (subspaces inside that namespace are addressable; other namespaces are not).
-
-## What the agent can do
-
-Query and mutate data (`data.query`, `data.mutate`), work on schema/definitions, portals, spaces/subspaces, workflows, tasks, blobs, and docs. The live tool list comes from the server.
-
-Docs: https://blitzgraph.com/docs
-
-## Install
-
-After this plugin is listed on the Cursor Marketplace, install **BlitzGraph** from Customize / Grok Bot connectors and complete OAuth.
-
-Until then, add the same remote URL as a custom MCP server.
-
-## License
-
-MIT
+[Documentation](https://blitzgraph.com/docs) · [MIT license](LICENSE)
